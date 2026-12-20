@@ -1,0 +1,3 @@
+# Preserve model bytes, including ASCII FBX files, on every checkout.
+*.[fF][bB][xX] -text
+*.[oO][bB][jJ] -text

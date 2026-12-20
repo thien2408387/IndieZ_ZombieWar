@@ -1,0 +1,94 @@
+# Unity-generated folders at the repository root
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.apk
+*.aab
+
+# IDE and local tooling
+/.vs/
+/.idea/
+/.cursor/
+/.cursorignore
+/.vscode/
+/.utmp/
+/.agents/
+/.codex/
+/AGENTS.md
+/Docs/*
+!/Docs/Screenshots/
+/*.csproj
+/*.unityproj
+/*.sln
+/*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.key
+*.pem
+*.keystore.meta
+*.jks.meta
+*.p12.meta
+*.pfx.meta
+*.key.meta
+*.pem.meta
+/local.properties
+/.npmrc
+/.upmconfig.toml
+
+# Generated Addressables content
+/Assets/AddressableAssetsData/*/addressables_content_state.bin*
+/Assets/AddressableAssetsData/Android.meta
+/Assets/AddressableAssetsData/Windows.meta
+/Assets/StreamingAssets/aa.meta
+/Assets/StreamingAssets/aa/
+
+# Local backups, project notes and preview scene. Keep the preview materials.
+/Assets/_SDK/Template/Scenes/Gameplay.unity.corrupt_20260715*
+/Assets/_Game/Docs/
+/Assets/_Game/Docs.meta
+/Assets/SandstormPreview/Sandstorm.unity
+/Assets/SandstormPreview/Sandstorm.unity.meta
+/Assets/Screenshots/
+/Assets/Screenshots.meta
+
+# Imported demo scenes and installer archives not used by the game
+/Assets/Pure Poly/Free Low Poly Nature Pack/Scenes/Demo_Terrain.unity*
+/Assets/Pure Poly/Free Low Poly Nature Pack/Terrain/Terrain.asset*
+/Assets/Pure Poly/Free Low Poly Nature Pack/Materials/URP_to_Built_in_Materials.unitypackage*
+/Assets/Plugins/Sirenix/Demos/
+/Assets/Plugins/Sirenix/Demos.meta
+/Assets/ithappy/Military_Free/Render_Pipeline_Convert/*.unitypackage*
+
+# Metadata for empty legacy folders
+/Assets/_Game/Prefabs/Shooters.meta
+/Assets/_Game/Scripts/Demo/Runtime.meta
+/Assets/_Game/Scripts/ZombieWar/Projectile.meta
+/Assets/_Game/Sprites/UISolitaire.meta

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97dd552bb2269ef46b3feae9ca431261, type: 3}
+  m_Name: FailTypeSO
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieWar.SDK.Gameplay.FailTypeSO
+  configs:
+  - failType: 1
+    loseSprite: {fileID: 21300000, guid: 279c0504c9d8cee4daae4c1d81f6e2cb, type: 3}
+    loseText: Out Of Space
+    reviveSprite: {fileID: 21300000, guid: 279c0504c9d8cee4daae4c1d81f6e2cb, type: 3}
+    reviveTitle: Out Of Space
+    reviveDescription: Get <color=red>30% MORE SPACE</color> to continue playing.

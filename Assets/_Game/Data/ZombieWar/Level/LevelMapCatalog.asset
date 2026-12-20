@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63c9777026b3e334484fa90a3e6aa9c6, type: 3}
+  m_Name: LevelMapCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - levelNumber: 1
+    mapAddress: ZombieWar/Levels/Level1
+    displayName: Sandstorm
+    constrainPlayerToNavMesh: 1
+    waveConfig: {fileID: 11400000, guid: 383260717f9414741a5f0a012a547ae9, type: 2}
+  - levelNumber: 2
+    mapAddress: ZombieWar/Levels/Level2
+    displayName: Checkpoint
+    constrainPlayerToNavMesh: 1
+    waveConfig: {fileID: 11400000, guid: f3076d80e129b374d94d068eee38526f, type: 2}
